@@ -79,7 +79,7 @@ export function NewsModal({ news, onClose }: NewsModalProps) {
                   className="inline-block"
                 >
                   <Button className="bg-[#014635] hover:bg-[#00332a] text-white flex items-center gap-2 cursor-pointer text-xs md:text-sm">
-                    Ler no G1 Economia
+                    Ler no {news.source || "Portal Originário"}
                     <ExternalLink className="w-4 h-4" />
                   </Button>
                 </a>

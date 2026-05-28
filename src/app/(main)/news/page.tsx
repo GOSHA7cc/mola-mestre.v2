@@ -8,7 +8,7 @@ import { NewsModal } from "@/components/news/news-modal";
 
 import { NewsItem } from "../../../types/news"; 
 
-const CATEGORIES = ["TODAS", "MERCADO", "AÇÕES", "CRIPTO", "FIIS", "MACRO"];
+const CATEGORIES = ["TODAS", "MERCADO", "INVESTIMENTOS", "AÇÕES", "CRIPTO", "FIIS", "MACRO"];
 
 export default function NewsPage() {
   const [newsSelecionada, setNewsSelecionada] = useState<NewsItem | null>(null);
